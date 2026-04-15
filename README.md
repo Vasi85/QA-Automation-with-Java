@@ -1,8 +1,8 @@
 # QA Automation with Java
 
-This repository contains an automation testing project built with **Java** during my early QA training.
+This repository contains practical exercises and an automation framework project built with **Java** during my QA training.
 
-The project focuses on automated UI testing using widely used QA tools and frameworks.
+The projects focus on automated UI testing using a Java-based test automation stack and structured testing practices.
 
 ## Technologies Used
 
@@ -11,6 +11,11 @@ The project focuses on automated UI testing using widely used QA tools and frame
 * Maven
 * TestNG
 
+## Repository Structure
+
+* **01-Practice** – homework tasks and practice exercises
+* **02-Exam-Project** – structured automation framework project
+
 ## Covered Concepts
 
 * UI Test Automation
@@ -18,12 +23,12 @@ The project focuses on automated UI testing using widely used QA tools and frame
 * Element Locators
 * Assertions
 * Test Execution
-* Structured Test Suites
+* Test Structure
+* Automation Framework Basics
 
 ## Why This Matters for QA
 
-This project demonstrates early hands-on experience with test automation and working with a standard Java-based automation stack.
-
-It reflects long-term interest in software testing and continuous development of QA skills.
+This repository demonstrates hands-on experience with Java test automation tools and reflects long-term interest in software testing and continuous skill development.
 
 Part of my QA learning journey.
+
